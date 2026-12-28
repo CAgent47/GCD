@@ -1,7 +1,9 @@
 # GCD (V2.0.0) 🚀
 `GraphicCardDriver-installer` 
 
+
 *version 2.5.0 comming soon...*
+
 
 Many people who use have problems installing graphics card drivers, and I came to this post to solve this problem for them.
 
