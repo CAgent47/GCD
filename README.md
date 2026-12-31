@@ -33,7 +33,7 @@ All you can do is relax, watch and star this post.😉**
 
 1. Download 📦
 ```bash
-git clone https://github.com/CAgent47/GraphicCardDriver-installer-for-Debian13.git
+git clone https://github.com/CAgent47/GCD.git
 ```
 
 2. **Extract File and Goto Script Folder 📂**
